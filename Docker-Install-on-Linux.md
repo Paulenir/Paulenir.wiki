@@ -31,10 +31,15 @@ To validate the repository you are using, check with the command below:
 The command above will show the DOCKER repository, instead of the default Ubuntu directory, which will appear like this:
 
 **docker-ce:**
+
     **Installed: (none)**
+
     **Candidate: 16.04.1~ce~4-0~ubuntu**
+
     **Version table:**
+
         **16.04.1~ce~4-0~ubuntu 500**
+
              **500 https://download.docker.com/linux/ubuntubionic/stableamd64packages**
 
 Now with the repositories available, we will carry out the DOCKER installation commands. Use the command below:
