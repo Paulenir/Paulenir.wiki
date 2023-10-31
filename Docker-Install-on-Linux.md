@@ -6,13 +6,11 @@ First you must have an environment configured with the Linux operating system. I
 With an accessible and running Linux environment, start with the update commands.
 
 **sudo apt update**
-
 **sudo apt upgrade**
 
 Finishing the updates automatically (You need to be connected to the internet) follow the steps below, fulfilling the basic requirements, with the following commands:
 
 **sudo apt-get install curl apt-transport-https ca-certificates software-properties-common**
-
 
 After installing the requirements, add the DOCKER repositories and the GPG key (Encryption Key).
 
